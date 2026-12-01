@@ -98,7 +98,7 @@ public sealed class AplicacaoEmExecucao : IAsyncDisposable
         {
             infoProcesso.Environment["SupabaseSettings__ChaveDeServico"] = chaveDeServicoDoAmbiente;
             infoProcesso.Environment["SupabaseSettings__UrlBase"] =
-                Environment.GetEnvironmentVariable("SupabaseSettings__UrlBase") ?? "https://mjnlzsucdsxqahabsniy.supabase.co";
+                Environment.GetEnvironmentVariable("SupabaseSettings__UrlBase") ?? "https://yinybvmspynwsweziwgy.supabase.co";
             infoProcesso.Environment["SupabaseSettings__Bucket"] =
                 Environment.GetEnvironmentVariable("SupabaseSettings__Bucket") ?? "images";
             infoProcesso.Environment["SupabaseSettings__Pasta"] =

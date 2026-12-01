@@ -2,7 +2,7 @@ namespace DocesCabana.Infrastructure.Settings;
 
 public class SupabaseSettings
 {
-    public string UrlBase { get; set; } = "https://mjnlzsucdsxqahabsniy.supabase.co";
+    public string UrlBase { get; set; } = "https://yinybvmspynwsweziwgy.supabase.co";
 
     public string Bucket { get; set; } = "images";
 

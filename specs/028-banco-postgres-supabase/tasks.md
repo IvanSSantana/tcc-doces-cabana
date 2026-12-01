@@ -36,7 +36,7 @@
 
 - [x] **T001** — Criar branch `028-banco-postgres-supabase` a partir de `main` (com a `027` já mergeada).
 - [x] **T002** — `dotnet build`: êxito, 2 avisos (os `NU1903` que a Fase 6 deve derrubar). Números de partida: `DocesCabana.Tests` 679 testes / 5s no total, dos quais `Integration/` é 60 testes / 1s. `DocesCabana.Tests.E2E` (`Categoria!=Externo`) é 185 testes / ~6min22s — medido na sessão da `027`, não refeito aqui por não tocar banco novo ainda.
-- [x] **T003** — **Confirmado exatamente o que o plano previu.** `db.mjnlzsucdsxqahabsniy.supabase.co` só tem registro `AAAA` (IPv6 puro, sem `A`) e a conexão TCP na porta 5432 deu timeout desta máquina. O pooler em modo Session (`aws-0-us-east-2.pooler.supabase.com:5432`, `SSL Mode=Require`, usuário `postgres.mjnlzsucdsxqahabsniy`) conecta. `select version()`: **PostgreSQL 17.6** — decide a imagem da T011 (`postgres:17-alpine`). Connection string em *user secrets* (`ConnectionStrings:DefaultConnection`), ao lado de `SupabaseSettings:ChaveDeServico`.
+- [x] **T003** — **Confirmado exatamente o que o plano previu.** `db.yinybvmspynwsweziwgy.supabase.co` só tem registro `AAAA` (IPv6 puro, sem `A`) e a conexão TCP na porta 5432 deu timeout desta máquina. O pooler em modo Session (`aws-0-us-east-2.pooler.supabase.com:5432`, `SSL Mode=Require`, usuário `postgres.yinybvmspynwsweziwgy`) conecta. `select version()`: **PostgreSQL 17.6** — decide a imagem da T011 (`postgres:17-alpine`). Connection string em *user secrets* (`ConnectionStrings:DefaultConnection`), ao lado de `SupabaseSettings:ChaveDeServico`.
 
 ## Fase 2 — O provider
 
